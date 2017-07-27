@@ -1,6 +1,6 @@
 ## CASMinMin\\`CASMinMin`
 
-Kelas utama dari project ini. Kelas ini yang akan menangani login ke `(sso|cas).unpar.ac.id`. Kelas ini akan membutuhkan [Service](Service.md) dan [Identity](Identity.md) untuk login atau anda dapat berikan [Cookie](#cookie) jika anda pernah login dan menyimpan informasi cookienya.
+Kelas utama dari project ini. Kelas ini yang akan menangani login ke `(sso|cas).unpar.ac.id`. Kelas ini akan membutuhkan [Service](Service) dan [Identity](Identity) untuk login atau anda dapat berikan [Cookie](#cookie) jika anda pernah login dan menyimpan informasi cookienya.
 
 ### Daftar Isi
 

@@ -12,14 +12,14 @@ Project ini dibuat dengan PHP7.0, namun support PHP 5.6 (untested), dan PHP7.1(u
 
 ## Daftar isi dokumentasi
 
-- CASMinMin\\[CASMinMin](CASMinMin.md)() -- Kelas utama dari project ini.
-- CASMinMin\Identity\\[Generic](Identity_Generic.md)() -- Kelas Identitas, versi general.
-- CASMinMin\Identity\\[NPM](Identity_NPM.md)() -- Kelas Identitas, versi menggunakan NPM.
+- CASMinMin\\[CASMinMin](CASMinMin)() -- Kelas utama dari project ini.
+- CASMinMin\Identity\\[Generic](Identity_Generic)() -- Kelas Identitas, versi general.
+- CASMinMin\Identity\\[NPM](Identity_NPM)() -- Kelas Identitas, versi menggunakan NPM.
 - CASMinMin\Services\\[StudentPortal](Service_StudentPortal)() -- Kelas yang akan mencoba mengontak Student Portal UNPAR.
 
 ### Base Class
 
 Kelas ini adalah kelas dasar / Interface yang digunakan untuk meseragamkan semua API yang diperlukan. Jadi jika anda membuat sendiri aplikasi anda, anda hanya perlu meng*implement* kelas ini dan melengkapi method method yang diperlukan.
 
-- CASMinMin\Identity\\[IdentityBase](Identity_IdentityBase.md)
-- CASMinMin\Services\\[ServicesBase](Services_ServicesBase.md)
+- CASMinMin\Identity\\[IdentityBase](Identity_IdentityBase)
+- CASMinMin\Services\\[ServicesBase](Services_ServicesBase)
